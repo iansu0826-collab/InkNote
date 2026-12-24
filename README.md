@@ -4,7 +4,7 @@
 
 InkNote 是給 Android 平板與觸控筆使用的手寫筆記 App，免費、沒有廣告、不需要帳號，也不會連上網路。
 
-**[下載最新版 APK](https://github.com/iansu0826-collab/InkNote/releases/latest)**　·　[使用說明](docs/guide.md)　·　[安裝方式](#安裝)
+**[下載最新版 APK](https://github.com/iansu0826-collab/InkNote/releases/latest)**　·　[使用說明](docs/guide.md)　·　[從 Samsung Notes 搬家](docs/samsung-notes.md)　·　[安裝方式](#安裝)
 
 ![用 S Pen 在 InkNote 上寫的筆記](docs/images/writing.png)
 
@@ -31,7 +31,6 @@ InkNote 是給 Android 平板與觸控筆使用的手寫筆記 App，免費、�
 ### 做筆記需要的都有
 - A4 多頁連續捲動，空白、橫線、方格、點陣四種底紋。
 - 匯入 PDF 講義直接在上面寫，也能插入圖片、照片與文字框。
-- **從 Samsung Notes 搬過來**：匯入 `.sdocx` 後，每一筆仍可擦除、圈選、改顏色與繼續書寫。[做法與限制](docs/guide.md#從-samsung-notes-搬過來)
 - **螢光筆永遠在字的下面**，字不會被蓋淡，匯出的 PDF 也一樣。
 - 把常用的頁面、圖片或 PDF 存成範本，新增頁面時直接套用。
 - 圈選後移動、縮放、旋轉、改顏色；整筆或局部擦除。
@@ -40,6 +39,19 @@ InkNote 是給 Android 平板與觸控筆使用的手寫筆記 App，免費、�
 ![螢光筆畫在字的下面](docs/images/highlighter.png)
 
 ![在匯入的 PDF 上書寫](docs/images/pdf.png)
+
+### 從 Samsung Notes 搬過來
+- 匯入後的每一筆**仍是筆跡，不是圖片**，可以擦除、圈選、改顏色與繼續書寫。
+- 可以一次匯入好幾本，也能把頁面加到現有的筆記。
+
+![同一頁筆記在 Samsung Notes 與匯入 InkNote 之後的樣子](docs/images/samsung-compare.png)
+
+1. 在 Samsung Notes 長按筆記，按「更多 → 另存為 → Samsung Notes 檔案」。
+2. 在 InkNote 按「⋮ → 匯入三星筆記…」，選剛才的檔案。
+
+請注意：毛筆的粗細變化、錄音與表格不會保留，還不支援無限捲動的頁面；確認匯入正確之前，請留著三星的原檔。
+
+**[完整圖文教學、動畫與注意事項](docs/samsung-notes.md)**
 
 ## 需要什麼
 
