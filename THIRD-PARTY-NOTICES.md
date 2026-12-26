@@ -6,7 +6,7 @@
 
 | 函式庫 | 著作權人 |
 | --- | --- |
-| AndroidX（Ink、Compose、Room、Activity、Core、Lifecycle 等） | The Android Open Source Project |
+| AndroidX（Ink、Compose、Room、Activity、Core、Lifecycle、HeifWriter 等） | The Android Open Source Project |
 | Kotlin 標準函式庫、kotlinx.coroutines | JetBrains s.r.o. 與貢獻者 |
 | Ink、Ink Stroke Modeler、Abseil、TCMalloc（包含在 Ink 的原生程式庫中） | Google LLC 與貢獻者 |
 | LLVM libc++（Apache License 2.0 with LLVM Exceptions） | LLVM Project 貢獻者 |
